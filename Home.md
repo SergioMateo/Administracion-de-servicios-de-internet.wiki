@@ -9,10 +9,13 @@
    Un FQDN (**fully qualified domain name**) es un nombre que incluye el nombre de la computadora y el nombre de dominio asociado a ese equipo.<br />
 
 <b>3. Enumerar servicios de servidores.</b><br />
+   Los principales servicios son:  
+
    * Servicio WEB
    * Servicio de CORREO
    * Servicio de ARCHIVO
    * Servicio de DNS  
+   * Servicio de PROXY
 
 <b>4. ¿Que es un servidor y que es un cliente?</b><br />
    En la arquitectura **Cliente-servidor**, el servidor es el que provee de recursos o servicios y el cliente es       quien los demanda.

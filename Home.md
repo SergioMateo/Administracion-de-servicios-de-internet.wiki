@@ -4,8 +4,10 @@
    La IP pública es la IP que tiene asignada cualquier equipo o dispositivo conectado de forma directa a Internet.<br />
    Las IP públicas son siempre únicas. No se pueden repetir.<br />
    Las IP privadas se utiliza para identificar equipos o dispositivos dentro de una red doméstica o privada.<br /> 
+
 <b>2. ¿Que es FQDN?</b><br />
    Un FQDN (**fully qualified domain name**) es un nombre que incluye el nombre de la computadora y el nombre de dominio asociado a ese equipo.<br />
+
 <b>3. Enumerar servicios de servidores.</b><br />
    * Servicio WEB
    * Servicio de CORREO

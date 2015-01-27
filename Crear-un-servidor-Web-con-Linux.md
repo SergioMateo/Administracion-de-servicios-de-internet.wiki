@@ -48,6 +48,43 @@ Editamos el archivo /etc/resolv.conf y tiene que quedar así:
 `nameserver 8.8.8.8`  
 `nameserver 8.8.4.4`  
 
+Ahora vamos a instalar el paquete "openssh server" que nos permitirá conectarnos de forma remota a nuestro servidor.  
+
+`sudo apt-get install openssh-server`  
+
+Con una aplicación como "PUTTY" podemos probar que la instalación se ha realizado correctamente.  
+
+Para intalar el servicio de FTP, debemos instalar el paquete "vsftpd":  
+
+`sudo apt-get install vsftpd`  
+
+Finalizada la instalación editaremos el archivo /etc/vsftpd.conf:  
+
+`sudo nano /etc/vsftpd.conf`  
+
+Nos debemos asegurar que las siguientes opciones esten omo las siguientes:  
+
+`anonymous_enable=NO`  
+`local_enable=YES`    
+`write_enable=YES`   
+`local_umask=022`  
+`chroot_local_user=YES`  
+
+ Con un cliente FTP como Filezilla podemos conectarnos a nuestro servidor y ver que todo funciona correctamente.
+
+Para instalar una web, vamos a instalar Wordpress. Despues de descargarlo de su [web oficial](https://es.wordpress.org/wordpress-4.1-es_ES.zip)  
+Una vez descargado y descomprimido, con un editor de texto plano, editamos el archivo `wp-config-sample.php`. Introduciremos los datos de identificación de la base de datos para wordpress que debemos de haber creado con "phpmyadmin". Finalmente guardamos el archivo com `wp-config.php`.
+Una vez hecho esto, con Filezilla seleccionamos la carpeta wordpress y la subimos al servidor a la ubicación /var/www/html.  
+
+Tan solo nos restará terminar la instalación rellenando uno pocos campos de datos.
+
+
+
+
+
+
+
+
 
 
 

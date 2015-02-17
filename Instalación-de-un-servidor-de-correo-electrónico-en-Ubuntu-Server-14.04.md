@@ -118,16 +118,34 @@ Una vez hecha la copia de seguridad, editamos el archivo "/etc/bind/named.conf.l
 
 Y añadimos las siguientes lineas:  
 
-`// Busqueda Directa`    
-`zone "servidor3.com"{`    
-      `type master;`  `    
-      `file "/etc/bind/db.servidor3.com";`    
-`};`    
-`// Busqueda Inversa`   
-`zone "1.168.192.in.addr.arpa"{`    
-      `type master;`    
-      `file "/etc/bind/db.192.168.1";`    
-`};`  
+![](http://grabilla.com/05211-1a08b434-e1d0-4c61-bdec-d0b7dd620b5b.jpg)  
 
+Una vez hecho esto ejecutamos el comando named-checkconf y si no nos da ninguna linea de error, todo va bien:  
+
+`named-checkconf`  
+
+Vamos a editar otro archivo de configuración, pero primero haremos una copia de seguridad del mismo:
+
+`cp /etc/bind/db.local /etc/bind/db.servidor3.com`  
+
+Una vez hecha la copia de seguridad, editamos el archivo "/etc/bind/db.servidor3.com" en el debemos sustituir "localhost" por el nombre de dominio de nuestro servidor:  
+
+`nano /etc/bind/db.servidor3.com`  
+
+Nos debe quedar de la siguiente manera:  
+
+![](http://grabilla.com/05211-c1dbce88-e74b-4a42-879c-91adf33008d6.jpg)  
+
+Una vez hecho esto ejecutamos el comando "named-checkzone servidor3.com /etc/bind/db.servidor3.com si no nos da ninguna linea de error, todo va bien:  
+
+`named-checkzone servidor3.com /etc/bind/db.servidor3.com`  
+
+Ahora vamos a editar nuestra busqueda inversa, para ello hacemos una copia del archivo a modificar y la editamos:  
+
+`cp /etc/bind/db.127 /etc/bind/db.192.168.1`    
+
+`nano /etc/bind/db.192.168.1`  
+
+Y volvemos a sustituir todas las ocurrencias de "localhost" por "servidor3.com" y quedará la de siguiente manera:    
 
 

@@ -27,9 +27,9 @@ Los principales servidores de webmail son:
 *  yahoo  
 
 Ventajas de webmail:  
-Los mensajes pueden leerse, escribirse y enviarse desde cualquier lugar con un explorador y conexión a Internet.
-Los mensajes no tienen que descargarse al ordenador.
-Las cuentas de correo pueden crearse fácilmente, lo que permite crear cuentas para uso anónimo fácilmente.
+*  Los mensajes pueden leerse, escribirse y enviarse desde cualquier lugar con un explorador y conexión a Internet.
+*  Los mensajes no tienen que descargarse al ordenador.
+*  Las cuentas de correo pueden crearse fácilmente, lo que permite crear cuentas para uso anónimo fácilmente.
 
 Desventajas de webmail:  
 *  El usuario tiene que estar conectado a Internet mientras lee y escribe los mensajes.

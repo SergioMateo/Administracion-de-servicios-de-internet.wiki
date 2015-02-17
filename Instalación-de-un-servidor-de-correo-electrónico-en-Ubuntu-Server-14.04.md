@@ -92,3 +92,42 @@ Desventajas de webmail:
 *  No se pueden guardar los mensajes en el disco duro.
 *  Cuando la conexión a Internet es lenta, puede ser difícil enviar los mensajes.
 *  Los mensajes enviados utilizando webmail son unas veinte veces más grandes, ya que el mensaje se envuelve en código html, por lo que hace más lento su uso.
+
+#### Instalación de qmail  
+Para instalar cualquier MTA primero habremos de configurar en nuestro servidor el servicio de DNS.  
+
+Primero actualizaremos nuestro sistema:
+ 
+`sudo apt-get update`  
+
+`sudo apt-get upgrade`  
+
+Instalamos **bind9** que nos proporcionara el servicio de DNS, pero primero nos logearemos com root:  
+
+`sudo -s`
+
+`sudo apt-get install bind9`  
+
+Despues de instalar bind9 vamos a editar un archivo de configuración, pero primero haremos una copia de seguridad del mismo:
+
+`cp /etc/bind/named.conf.local /etc/bind/named.conf.local.backup`  
+
+Una vez hecha la copia de seguridad, editamos el archivo "/etc/bind/named.conf.local":
+
+`nano /etc/bind/named.conf.local`  
+
+Y añadimos las siguientes lineas:  
+
+`// Busqueda Directa  
+zone "servidor3.com"{  
+      type master;  
+      file "/etc/bind/db.servidor3.com";  
+};  
+// Busqueda Inversa  
+zone "1.168.192.in.addr.arpa"{  
+      type master;  
+      file "/etc/bind/db.192.168.1";  
+};`  
+
+
+

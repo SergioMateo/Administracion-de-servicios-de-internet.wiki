@@ -10,7 +10,7 @@ El protocolo IMAP es más moderno y ofrece más posibilidades que POP3. Por ejem
 
 #### Que servidor instalar:
 Evidentemente vamos a pasar de instalar Microsoft Exchange. Exim nos permitiría el envio de correo, pero solo de forma local, aunque se puede configurar junto con una cuenta externa para usarlo de forma local y enviar correos al exterior. Por tanto, descartado. Sendmail es un MTA de otra epoca en la que en internet se conocia todo el mundo y no habia necesidad de progamar con una alta seguridad, descartado también. Con las opciones que nos habian dado, tan solo tenemos dos posibilidades.   
-#### POSTFIX O QMAIL  
+#### Postfix o Qmail  
 Ambos son unos MTA extendidos, con una gran comunidad y con suficiente documentación disponible, pero si nos decantamos por la sencillez de configuración optaremos por **Postfix** y si prferimos sacrificar un poco de sencillez en pro de un poco más de seguridad podemos instalar **Qmail**
 
 #### Que es un Webmail  

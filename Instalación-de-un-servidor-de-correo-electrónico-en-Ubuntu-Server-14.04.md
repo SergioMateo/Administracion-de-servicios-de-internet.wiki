@@ -118,16 +118,16 @@ Una vez hecha la copia de seguridad, editamos el archivo "/etc/bind/named.conf.l
 
 Y añadimos las siguientes lineas:  
 
-`// Busqueda Directa  
-zone "servidor3.com"{  
-      type master;  
-      file "/etc/bind/db.servidor3.com";  
-};  
-// Busqueda Inversa  
-zone "1.168.192.in.addr.arpa"{  
-      type master;  
-      file "/etc/bind/db.192.168.1";  
-};`  
+`// Busqueda Directa`    
+`zone "servidor3.com"{`    
+      `type master;`  `    
+      `file "/etc/bind/db.servidor3.com";`    
+`};`    
+`// Busqueda Inversa`   
+`zone "1.168.192.in.addr.arpa"{`    
+      `type master;`    
+      `file "/etc/bind/db.192.168.1";`    
+`};`  
 
 
 

@@ -10,6 +10,61 @@ El protocolo IMAP es más moderno y ofrece más posibilidades que POP3. Por ejem
 
 #### Que servidor instalar:
 Evidentemente vamos a pasar de instalar Microsoft Exchange. Exim nos permitiría el envio de correo, pero solo de forma local, aunque se puede configurar junto con una cuenta externa para usarlo de forma local y enviar correos al exterior. Por tanto, descartado. Sendmail es un MTA de otra epoca en la que en internet se conocia todo el mundo y no habia necesidad de progamar con una alta seguridad, descartado también. Con las opciones que nos habian dado, tan solo tenemos dos posibilidades.   
+
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-s6z2{text-align:center}
+.tg .tg-hgcj{font-weight:bold;text-align:center}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-s6z2">MTA</th>
+    <th class="tg-hgcj">DESARROLLO</th>
+    <th class="tg-hgcj">SEGURIDAD</th>
+    <th class="tg-hgcj">CARACTERÍSTICAS</th>
+    <th class="tg-hgcj">RENDIMIENTO</th>
+    <th class="tg-hgcj">COMP. SENDMAIL</th>
+    <th class="tg-hgcj">MODULAR</th>
+  </tr>
+  <tr>
+    <td class="tg-hgcj">qmil</td>
+    <td class="tg-s6z2">normal</td>
+    <td class="tg-s6z2">alta</td>
+    <td class="tg-s6z2">altas</td>
+    <td class="tg-s6z2">alto</td>
+    <td class="tg-s6z2">complementos</td>
+    <td class="tg-s6z2">sí</td>
+  </tr>
+  <tr>
+    <td class="tg-hgcj">sendmail</td>
+    <td class="tg-s6z2">alto</td>
+    <td class="tg-s6z2">baja</td>
+    <td class="tg-s6z2">altas</td>
+    <td class="tg-s6z2">bajo</td>
+    <td class="tg-s6z2">X</td>
+    <td class="tg-s6z2">no</td>
+  </tr>
+  <tr>
+    <td class="tg-hgcj">postfix</td>
+    <td class="tg-s6z2">bajo</td>
+    <td class="tg-s6z2">alta</td>
+    <td class="tg-s6z2">normales</td>
+    <td class="tg-s6z2">alto</td>
+    <td class="tg-s6z2">sí</td>
+    <td class="tg-s6z2">sí</td>
+  </tr>
+  <tr>
+    <td class="tg-hgcj">exim</td>
+    <td class="tg-s6z2">normal</td>
+    <td class="tg-s6z2">baja</td>
+    <td class="tg-s6z2">altas</td>
+    <td class="tg-s6z2">normal</td>
+    <td class="tg-s6z2">sí</td>
+    <td class="tg-s6z2">no</td>
+  </tr>
+</table>
 #### Postfix o Qmail  
 Ambos son unos MTA extendidos, con una gran comunidad y con suficiente documentación disponible, pero si nos decantamos por la sencillez de configuración optaremos por **Postfix** y si prferimos sacrificar un poco de sencillez en pro de un poco más de seguridad podemos instalar **Qmail**
 
